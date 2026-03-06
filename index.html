@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Bhaskara</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login" id="login">
+    <h2>Login</h2>
+
+    <input type="text" id="usuario" placeholder="Usuário">
+    <input type="password" id="senha" placeholder="Senha">
+
+    <button onclick="entrar()">Entrar</button>
+
+    <p id="erroLogin"></p>
+</div>
+
+
+<div class="container" id="calculadora" style="display:none">
+
+<h2>Cálculo de X1 e X2</h2>
+
+<input type="text" id="a" placeholder="Valor de A">
+<input type="text" id="b" placeholder="Valor de B">
+<input type="text" id="c" placeholder="Valor de C">
+
+<button onclick="calcular()">Calcular</button>
+
+<p id="resultado"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
